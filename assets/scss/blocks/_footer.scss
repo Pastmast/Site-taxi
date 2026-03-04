@@ -1,0 +1,16 @@
+.footer {
+	padding-block: 1.1rem 1.5rem;
+
+	&__container {
+		display: flex;
+		justify-content: center;
+		border-top: 0.0625rem solid rgba(255, 123, 100, 0.2);
+		padding-block-start: 1rem;
+	}
+
+	&__copy {
+		color: rgba(255, 217, 208, 0.8);
+		font-size: 0.85rem;
+		text-align: center;
+	}
+}

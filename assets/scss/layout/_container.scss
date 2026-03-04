@@ -1,0 +1,14 @@
+.container {
+	inline-size: min(92vw, 75rem);
+	margin-inline: auto;
+}
+
+.section {
+	padding-block: clamp(3.8rem, 8vw, 7rem);
+}
+
+@media (max-width: 47.99875rem) {
+	.section {
+		padding-block: 3.2rem;
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"name": "better-call-mike-landing",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Premium taxi landing page (San Francisco)",
+	"scripts": {
+		"scss:build": "sass assets/scss/main.scss assets/css/style.css --style=expanded",
+		"scss:watch": "sass --watch assets/scss/main.scss:assets/css/style.css"
+	},
+	"devDependencies": {
+		"sass": "^1.92.1"
+	}
+}

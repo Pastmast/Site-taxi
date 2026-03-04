@@ -1,0 +1,92 @@
+.contact {
+	&__card {
+		border-radius: var(--radius-xl);
+		text-align: center;
+		padding: clamp(1.5rem, 4vw, 2.5rem);
+	}
+
+	&__eyebrow {
+		text-transform: uppercase;
+		letter-spacing: 0.09em;
+		font-size: 0.76rem;
+		color: rgba(255, 202, 189, 0.84);
+	}
+
+	&__title {
+		margin-block-start: 0.75rem;
+		font-size: clamp(1.65rem, 4.5vw, 2.65rem);
+		line-height: 1.1;
+		font-weight: 300;
+	}
+
+	&__text {
+		margin: 0.8rem auto 0;
+		max-inline-size: 41rem;
+		color: var(--color-text-muted);
+	}
+
+	&__telegram {
+		margin: 1.25rem auto 0;
+		inline-size: fit-content;
+		max-inline-size: 100%;
+		display: inline-flex;
+		align-items: center;
+		gap: 0.7rem;
+		padding: 0.6rem 0.9rem;
+		border-radius: 100vmax;
+		border-color: rgba(74, 187, 255, 0.35);
+		background: rgba(10, 28, 41, 0.52);
+		transition:
+			transform var(--transition-base),
+			box-shadow var(--transition-base),
+			border-color var(--transition-base);
+
+		&:hover,
+		&:focus-visible {
+			transform: translateY(-0.125rem);
+			box-shadow: 0 1rem 2rem rgba(55, 170, 255, 0.2);
+			border-color: rgba(122, 206, 255, 0.7);
+		}
+
+		&:focus-visible {
+			outline: 0.125rem solid rgba(198, 235, 255, 0.8);
+			outline-offset: 0.125rem;
+		}
+	}
+
+	&__telegram-icon {
+		inline-size: 2rem;
+		block-size: 2rem;
+		border-radius: 50%;
+		display: grid;
+		place-items: center;
+		background: linear-gradient(135deg, #2ea8ff, #1786d1);
+		box-shadow: 0 0.5rem 1rem rgba(35, 149, 226, 0.35);
+
+		svg {
+			inline-size: 1.15rem;
+			block-size: 1.15rem;
+			fill: #fff;
+		}
+	}
+
+	&__telegram-text {
+		font-size: 0.9rem;
+		color: rgba(233, 247, 255, 0.94);
+	}
+}
+
+@media (max-width: 47.99875rem) {
+	.contact {
+		&__telegram {
+			inline-size: 100%;
+			justify-content: center;
+			padding: 0.7rem 0.85rem;
+			border-radius: 1rem;
+		}
+
+		&__telegram-text {
+			font-size: 0.86rem;
+		}
+	}
+}

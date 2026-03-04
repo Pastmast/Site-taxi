@@ -1,0 +1,39 @@
+.about {
+	&__grid {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 0.9rem;
+	}
+
+	&__card {
+		border-radius: var(--radius-lg);
+		padding: 1.35rem;
+		transition:
+			transform var(--transition-base),
+			box-shadow var(--transition-base);
+
+		&:hover {
+			transform: translateY(-0.2rem) scale(1.01);
+			box-shadow: var(--shadow-strong);
+		}
+	}
+
+	&__card-title {
+		font-size: clamp(1.08rem, 1.8vw, 1.25rem);
+		line-height: 1.18;
+	}
+
+	&__card-text {
+		margin-block-start: 0.6rem;
+		color: var(--color-text-muted);
+		font-size: 0.95rem;
+	}
+}
+
+@media (max-width: 63.99875rem) {
+	.about {
+		&__grid {
+			grid-template-columns: 1fr;
+		}
+	}
+}
